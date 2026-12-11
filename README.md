@@ -21,7 +21,4 @@ Example: mode 2, Dwarka Sector 21 to Dwarka Sector 9, 09:00. The simulator repor
 This is an academic simulation, not an official or live journey planner. Route data and fare assumptions are approximate, based on 2024–2025 information. BFS minimises edges, not necessarily travel time. Station names and times require valid input; interchange modelling is simplified.
 
 ## Data and attribution
-Original coursework documentation cites [DMRC](https://delhimetrorail.com), YoMetro, Maps of India and transit apps, and acknowledges GitHub Copilot assistance. The underlying dataset is retained as submitted; verify redistribution permissions before publishing.
-
-## Future work
-Weighted shortest paths, validated data, robust input handling and an interactive interface.
+Original coursework documentation cites [DMRC](https://delhimetrorail.com), YoMetro, Maps of India and transit apps, and acknowledges GitHub Copilot assistance.
