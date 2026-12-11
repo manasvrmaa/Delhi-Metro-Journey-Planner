@@ -1,0 +1,147 @@
+BLUE_LINE
+Dwarka Sector 21,Dwarka Sector 8,3,No
+Dwarka Sector 8,Dwarka Sector 9,3,No
+Dwarka Sector 9,Dwarka Sector 10,3,No
+Dwarka Sector 10,Dwarka Sector 11,3,No
+Dwarka Sector 11,Dwarka Sector 12,3,No
+Dwarka Sector 12,Dwarka Sector 13,3,No
+Dwarka Sector 13,Dwarka Sector 14,3,No
+Dwarka Sector 14,Subash Nagar,3,No
+Subash Nagar,Tilak Nagar,3,No
+Tilak Nagar,Janak Puri East,3,No
+Janak Puri East,Janak Puri West,3,No
+Janak Puri West,Uttam Nagar West,3,No
+Uttam Nagar West,Uttam Nagar East,3,No
+Uttam Nagar East,Nawada,3,No
+Nawada,Dwaraka Mor,3,No
+Dwaraka Mor,Dwarka,3,No
+Dwarka,Rajouri Garden,4,No
+Rajouri Garden,Tagore Garden,3,No
+Tagore Garden,Subash Nagar,3,No
+Subash Nagar,Patel Nagar,3,No
+Patel Nagar,Shadi Pur,3,No
+Shadi Pur,Moti Nagar,3,No
+Moti Nagar,Ramesh Nagar,3,No
+Ramesh Nagar,Rajendra Place,3,No
+Rajendra Place,Karol Bagh,3,No
+Karol Bagh,Jhandewalan,3,No
+Jhandewalan,RK Ashram Marg,3,No
+RK Ashram Marg,Rajiv Chowk,3,Yes
+Rajiv Chowk,Barakhamba,2,No
+Barakhamba,Mandi House,3,No
+Mandi House,Supreme Court,3,No
+Supreme Court,Indraprasta,3,No
+Indraprasta,Yamuna Bank,3,No
+BLUE_LINE_BRANCH_1
+Yamuna Bank,Akshardham,4,No
+Akshardham,Mayur Vihar I,4,No
+Mayur Vihar I,Mayur Vihar Ext,3,No
+Mayur Vihar Ext,New Ashok Nagar,4,No
+New Ashok Nagar,Noida Sect 15,4,No
+Noida Sect 15,Noida Sect 16,3,No
+Noida Sect 16,Noida Sect 18,3,No
+Noida Sect 18,Botanical Garden,3,No
+Botanical Garden,Golf Course,3,No
+Golf Course,Noida City Centre,3,No
+Noida City Centre,Noida Sector 34,4,No
+Noida Sector 34,Noida Sector 52,4,No
+Noida Sector 52,Noida Sector 61,3,No
+Noida Sector 61,Noida Sector 59,3,No
+Noida Sector 59,Noida Sector 62,3,No
+Noida Sector 62,Noida Electronic City,4,No
+BLUE_LINE_BRANCH_2
+Yamuna Bank,Laxmi Nagar,4,No
+Laxmi Nagar,Nirman Vihar,4,No
+Nirman Vihar,Preet Vihar,4,No
+Preet Vihar,Karkarduma,4,No
+Karkarduma,Anand Vihar,4,No
+Anand Vihar,Kaushambi,4,No
+Kaushambi,Vaishali,4,No
+MAGENTA_LINE
+Janakpuri West,Dabri Mor,3,No
+Dabri Mor,Dashrath Puri,3,No
+Dashrath Puri,Palam,4,No
+Palam,Sadaar Bazaar Cantonment,4,No
+Sadaar Bazaar Cantonment,Terminal 1 IGI Airport,4,No
+Terminal 1 IGI Airport,Shankar Vihar,4,No
+Shankar Vihar,Vasant Vihar,3,No
+Vasant Vihar,Munirka,4,No
+Munirka,R.K Puram,3,No
+R.K Puram,Hauz Khas,4,No
+Hauz Khas,IIT Delhi,4,No
+IIT Delhi,Panchsheel Park,3,No
+Panchsheel Park,Chirag Delhi,3,No
+Chirag Delhi,Greater Kailash,3,No
+Greater Kailash,Nehru Enclave,3,No
+Nehru Enclave,Kalkaji Mandir,3,Yes
+Kalkaji Mandir,Okhla NSIC,4,No
+Okhla NSIC,Sukhdev Vihar,3,No
+Sukhdev Vihar,Jamia Millia Islamia,4,No
+Jamia Millia Islamia,Okhla Vihar,3,No
+Okhla Vihar,Jasola Vihar Shaheen Bagh,4,No
+Jasola Vihar Shaheen Bagh,Kalindi Kunj,3,No
+Kalindi Kunj,Okhla Bird Sanctuary,4,No
+Okhla Bird Sanctuary,Botanical Garden,4,No
+RED_LINE
+Shaheed Sthal,Hindon,5,No
+Hindon,Arthala,4,No
+Arthala,Mohan Nagar,4,No
+Mohan Nagar,Shyam Park,4,No
+Shyam Park,Major Mohit Sharma,3,No
+Major Mohit Sharma,Raj Bagh,3,No
+Raj Bagh,Shaheed Nagar,3,No
+Shaheed Nagar,Dilshad Garden,4,No
+Dilshad Garden,Jhilmil,3,No
+Jhilmil,Mansarovar Park,4,No
+Mansarovar Park,Shahdara,4,No
+Shahdara,Welcome,4,No
+Welcome,Seelampur,3,No
+Seelampur,Shastri Park,3,No
+Shastri Park,Kashmere Gate,4,Yes
+Kashmere Gate,Tis Hazari,3,No
+Tis Hazari,Pul Bangash,3,No
+Pul Bangash,Pratap Nagar,3,No
+Pratap Nagar,Shastri Nagar,3,No
+Shastri Nagar,Inderlok,3,No
+Inderlok,Kanhiya Nagar,4,No
+Kanhiya Nagar,Keshav Puram,3,No
+Keshav Puram,Netaji Subhash Place,4,No
+Netaji Subhash Place,Kohat Enclave,3,No
+Kohat Enclave,Pitam Pura,3,No
+Pitam Pura,Rohini East,4,No
+Rohini East,Rohini West,3,No
+Rohini West,Rithala,4,No
+VIOLET_LINE
+Kashmere Gate,Lal Qila,2,No
+Lal Qila,Jama Masjid,2,No
+Jama Masjid,Delhi Gate,2,No
+Delhi Gate,ITO,3,No
+ITO,Mandi House,3,No
+Mandi House,Janpath,3,No
+Janpath,Central Secretariat,3,No
+Central Secretariat,Khan Market,3,No
+Khan Market,Jawaharlal Nehru Stadium,3,No
+Jawaharlal Nehru Stadium,Jangpura,3,No
+Jangpura,Lajpat Nagar,3,No
+Lajpat Nagar,Moolchand,3,No
+Moolchand,Kailash Colony,3,No
+Kailash Colony,Nehru Place,3,No
+Nehru Place,Kalkaji Mandir,3,Yes
+Kalkaji Mandir,Govind Puri,4,No
+Govind Puri,Harkesh Nagar,3,No
+Harkesh Nagar,Jasola Apollo,3,No
+Jasola Apollo,Sarita Vihar,4,No
+Sarita Vihar,Mohan Estate,3,No
+Mohan Estate,Tughlakabad,4,No
+Tughlakabad,Badarpur,4,No
+Badarpur,Sarai,3,No
+Sarai,NHPC Chowk,3,No
+NHPC Chowk,Mewla Maharajpur,4,No
+Mewla Maharajpur,Sector 28,3,No
+Sector 28,Badkhal Mor,4,No
+Badkhal Mor,Faridabad Old,4,No
+Faridabad Old,Neelam Chowk Ajronda,3,No
+Neelam Chowk Ajronda,Bata Chowk,3,No
+Bata Chowk,Escorts Mujesar,4,No
+Escorts Mujesar,Sant Surdas Sihi,3,No
+Sant Surdas Sihi,Raja Nahar Singh,4,No
